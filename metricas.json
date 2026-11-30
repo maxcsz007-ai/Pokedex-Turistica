@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.86,
+  "balanced_accuracy": 0.8103174603174603,
+  "f1_macro": 0.8293769047840929,
+  "n_prueba": 50,
+  "fase": "fase2.keras",
+  "cobertura_umbral_conocidos": 0.76,
+  "exactitud_aceptados": 0.9736842105263158
+}

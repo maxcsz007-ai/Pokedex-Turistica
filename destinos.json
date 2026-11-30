@@ -1,0 +1,203 @@
+{
+  "basilica_ocotlan": {
+    "id": "basilica_ocotlan",
+    "nombre": "Basílica de Ocotlán",
+    "ubicacion": "Tlaxcala, Tlaxcala, México",
+    "descripcion": "Santuario mariano de arquitectura barroca novohispana.",
+    "dato_curioso": "Su fachada combina ladrillo y elementos blancos ornamentales.",
+    "fuente": "https://visitmexico.com/es/destino/17924/basilica-de-nuestra-senora-de-ocotlan",
+    "medalla": null,
+    "recomendaciones": [
+      "tizatlan",
+      "ocotelulco",
+      "museo_lira"
+    ],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "parque_nacional_la_malinche": {
+    "id": "parque_nacional_la_malinche",
+    "nombre": "Parque Nacional La Malinche",
+    "ubicacion": "Tlaxcala y Puebla, México",
+    "descripcion": "Área natural protegida alrededor de la montaña Matlalcuéyatl.",
+    "dato_curioso": "El parque abarca territorio de ambos estados.",
+    "fuente": "https://simec.conanp.gob.mx/informacion/ficha/101",
+    "medalla": null,
+    "recomendaciones": [
+      "museo_yuhmu",
+      "centro_cultural_ixtenco"
+    ],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "plaza_toros_jorge_el_ranchero_aguilar": {
+    "id": "plaza_toros_jorge_el_ranchero_aguilar",
+    "nombre": "Plaza de Toros Jorge el Ranchero Aguilar",
+    "ubicacion": "Tlaxcala, Tlaxcala, México",
+    "descripcion": "Recinto histórico de la capital tlaxcalteca.",
+    "dato_curioso": "Ocupa parte del espacio del antiguo conjunto conventual franciscano.",
+    "fuente": "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/detalle/74957",
+    "medalla": null,
+    "recomendaciones": [
+      "museo_lira",
+      "museo_memoria",
+      "ocotelulco"
+    ],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "valquirico": {
+    "id": "valquirico",
+    "nombre": "Val'Quirico",
+    "ubicacion": "Nativitas, Tlaxcala, México",
+    "descripcion": "Conjunto turístico contemporáneo de estilo europeo.",
+    "dato_curioso": "Es un desarrollo moderno, no un pueblo medieval histórico.",
+    "fuente": "https://visitmexico.com/es/destino/2444/valquirico",
+    "medalla": null,
+    "recomendaciones": [
+      "san_miguel_milagro",
+      "museo_xochitecatl",
+      "museo_cacaxtla"
+    ],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "xochitecatl": {
+    "id": "xochitecatl",
+    "nombre": "Zona Arqueológica de Xochitécatl",
+    "ubicacion": "Nativitas, Tlaxcala, México",
+    "descripcion": "Centro ceremonial prehispánico emplazado en un cerro.",
+    "dato_curioso": "La Pirámide de las Flores es su estructura de mayor tamaño.",
+    "fuente": "https://lugares.inah.gob.mx/es/node/4332",
+    "medalla": null,
+    "recomendaciones": [
+      "museo_xochitecatl",
+      "museo_cacaxtla",
+      "san_miguel_milagro"
+    ],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "tizatlan": {
+    "id": "tizatlan",
+    "nombre": "Zona Arqueológica de Tizatlán",
+    "ubicacion": "Tlaxcala, Tlaxcala, México",
+    "descripcion": "Sitio arqueológico con vestigios del antiguo señorío.",
+    "dato_curioso": "Conserva altares con pintura policromada.",
+    "fuente": "https://lugares.inah.gob.mx/es/node/4357",
+    "medalla": "Guardián de Tizatlán",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "ocotelulco": {
+    "id": "ocotelulco",
+    "nombre": "Zona Arqueológica de Ocotelulco",
+    "ubicacion": "San Juan Totolac, Tlaxcala, México",
+    "descripcion": "Sitio prehispánico en la zona conurbada de la capital.",
+    "dato_curioso": "Sus pinturas presentan similitudes estilísticas con el Códice Borgia.",
+    "fuente": "https://lugares.inah.gob.mx/es/node/4442",
+    "medalla": "Huellas de Ocotelulco",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "museo_lira": {
+    "id": "museo_lira",
+    "nombre": "Museo Miguel N. Lira",
+    "ubicacion": "Tlaxcala, Tlaxcala, México",
+    "descripcion": "Museo dedicado a la vida y obra del escritor tlaxcalteca Miguel N. Lira.",
+    "dato_curioso": "Se encuentra en una casona del siglo XIX.",
+    "fuente": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1215",
+    "medalla": "Cronista de Tlaxcala",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "museo_memoria": {
+    "id": "museo_memoria",
+    "nombre": "Museo de la Memoria",
+    "ubicacion": "Tlaxcala, Tlaxcala, México",
+    "descripcion": "Recinto dedicado a la historia colonial de Tlaxcala.",
+    "dato_curioso": "Abrió como museo en 1999.",
+    "fuente": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=634",
+    "medalla": "Memoria viva",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "museo_yuhmu": {
+    "id": "museo_yuhmu",
+    "nombre": "Museo Comunitario de la Cultura Yuhmu de Ixtenco",
+    "ubicacion": "Ixtenco, Tlaxcala, México",
+    "descripcion": "Museo comunitario dedicado a la cultura yuhmu.",
+    "dato_curioso": "Es una alternativa de turismo cultural en la región oriental.",
+    "fuente": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1975",
+    "medalla": "Raíces Yuhmu",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "centro_cultural_ixtenco": {
+    "id": "centro_cultural_ixtenco",
+    "nombre": "Centro Cultural Ixtenco",
+    "ubicacion": "Ixtenco, Tlaxcala, México",
+    "descripcion": "Centro cultural registrado en el Sistema de Información Cultural.",
+    "dato_curioso": "Consulta su programación antes de acudir.",
+    "fuente": "https://sic.cultura.gob.mx/ficha.php?table=centro_cultural&table_id=1257",
+    "medalla": "Explorador de Ixtenco",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "san_miguel_milagro": {
+    "id": "san_miguel_milagro",
+    "nombre": "San Miguel del Milagro",
+    "ubicacion": "Nativitas, Tlaxcala, México",
+    "descripcion": "Localidad de tradición religiosa y peregrinación.",
+    "dato_curioso": "Se encuentra en la misma región que el complejo arqueológico Cacaxtla-Xochitécatl.",
+    "fuente": "https://visitmexico.com/es/destino/18114/essan-miguel-del-milagro",
+    "medalla": "Caminos de tradición",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "museo_xochitecatl": {
+    "id": "museo_xochitecatl",
+    "nombre": "Museo de Sitio de Xochitécatl",
+    "ubicacion": "Nativitas, Tlaxcala, México",
+    "descripcion": "Museo que conserva hallazgos arqueológicos del sitio.",
+    "dato_curioso": "Su colección incluye figurillas relacionadas con la vida ritual.",
+    "fuente": "https://lugares.inah.gob.mx/es/node/4316",
+    "medalla": "Legado de las Flores",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  },
+  "museo_cacaxtla": {
+    "id": "museo_cacaxtla",
+    "nombre": "Museo de Sitio de Cacaxtla",
+    "ubicacion": "Nativitas, Tlaxcala, México",
+    "descripcion": "Museo que exhibe piezas recuperadas del yacimiento.",
+    "dato_curioso": "Gran parte de su colección procede de excavaciones arqueológicas.",
+    "fuente": "https://lugares.inah.gob.mx/es/node/4313",
+    "medalla": "Explorador de Cacaxtla",
+    "recomendaciones": [],
+    "calificacion": null,
+    "resenas": [],
+    "horarios": null
+  }
+}

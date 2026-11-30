@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.env
+.env.*
+*.zip
+*.ipynb
+dataset_imagenes/
+imagenes_revision/
+exportacion/

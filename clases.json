@@ -1,0 +1,20 @@
+{
+  "clases": [
+    "basilica_ocotlan",
+    "parque_nacional_la_malinche",
+    "plaza_toros_jorge_el_ranchero_aguilar",
+    "valquirico",
+    "xochitecatl"
+  ],
+  "tamano_imagen": [
+    224,
+    224
+  ],
+  "umbral": 0.75,
+  "clase_desconocida": null,
+  "etiqueta_rechazo": "no_reconocido",
+  "preprocesamiento": "RGB, resize bilinear antialias 224x224, float32 0-255; escalado interno",
+  "umbral_calibrado": false,
+  "version": "prototipo_v2",
+  "tensorflow": "2.21.0"
+}
