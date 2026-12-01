@@ -1,4 +1,13 @@
-import os, json, sqlite3, secrets, hashlib, hmac, time, io, warnings
+import os
+
+# Configuración de TensorFlow para Render (CPU).
+# Se respeta la configuración de Environment si ya existe.
+os.environ.setdefault("CUDA_VISIBLE_DEVICES", "-1")
+os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
+os.environ.setdefault("TF_NUM_INTRAOP_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTEROP_THREADS", "1")
+
+import json, sqlite3, secrets, hashlib, hmac, time, io, warnings
 from pathlib import Path
 from contextlib import closing
 from functools import lru_cache
